@@ -41,6 +41,7 @@ We are committed to creating a diverse team that is inclusive to all cultural an
 	- Mailing list - Ishihara lab
 	- Mailing list - CPCB seminars
 	- Outlook Calendar - CQ1 microscope, if applicable
+	- Outlook Calendar - TC hood, if applicable
 	- Outlook Calendar - Fuji workstation, if applicable
 	- LabArchive - Ishihara lab Common Notebook
 	- IT - CSB VPN, Active Directory Group, Github (Keisuke requests Gengkon)
