@@ -21,4 +21,12 @@
 ## 6. Maintenance and Updates
 1. **Software and System Updates:** Coordinate with Dr. Ishihara before installing or updating softwares on the workstation as changes can impact other users’ workflows. Contact Dr. Ishihara for admin credentials and confirm the installation with him.
 2. **Backup and Data Security:** For projects requiring extended use or large datasets, ensure backups are in place and save critical files regularly.
+## 7. Hardware Specifications
+| Component | Spec |
+|---|---|
+| CPU | AMD Ryzen Threadripper PRO 5975WX, 32 cores / 64 threads, 3.60 GHz base |
+| RAM | 128 GB DDR4 ECC Registered, 3200 MHz (4 x 32 GB) |
+| GPU | NVIDIA GeForce RTX 3090, 24 GB GDDR6X |
+| Scratch Drive | 3.84 TB NVMe SSD (PCIe 4.0 x4) |
+| HDD | 2 x 18 TB SATA 7200RPM (36 TB total) |
 
