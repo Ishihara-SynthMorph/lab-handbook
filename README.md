@@ -106,6 +106,10 @@ We understand that unexpected emergencies arise and you cannot work as you had p
 	- LabArchives ELN: List Keisuke as Administrator for your notebook(s). Give access to your personal email for continued access after your Pitt account expires.
 	- Other digital notebooks: Export all entries as Word or PDF documents to  your folder in the Ishihara lab NAS. 
 	- Physical notebooks: Physical notebooks stay in the lab. Make a personal copy by scanning relevant pages.
+- [ ] Research code
+	- Transfer any repo that is published, used by others, or that Keisuke requests to the [Ishihara-SynthMorph](https://github.com/Ishihara-SynthMorph) organization (GitHub: repo Settings > General > Transfer ownership, or ask Keisuke to pull it in if you don't have transfer rights).
+	- Before transferring, remove any personal credentials/tokens and add a short README if one doesn't already exist, describing what the code does and how to run it.
+	- Repos that were purely personal exploration with no lasting value can stay on your personal account or be deleted — check with Keisuke if unsure.
 - [ ] Move your name to the almuni section in [LabMembers.md](LabMembers.md). Include the period that you were part of the group. This will be your last pull request to this repository!
 - [ ] Check all of the above with Keisuke.
 
