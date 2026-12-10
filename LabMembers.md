@@ -9,6 +9,7 @@
 - Qianzhi Deng | COBB MS Student
 - Deekshita Behara | COBB MS Student
 - Nehal Sharma | Physics PhD Student
+- Jialu Wang | CMSB PhD Student
 
 ## Alumni
 ### Undergraduate Students
