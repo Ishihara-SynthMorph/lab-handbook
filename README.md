@@ -86,6 +86,7 @@ Mark your vacation/absence days on the lab calendar. If you plan to be be away f
 
 - **1-1 meeting summaries (All members):** After each 1-1 meeting with Keisuke, please email a brief summary of the discussion and any action items by the end of the next business day. This helps Keisuke and the lab member to follow up on any items and prepare for the next meeting.
 - **Documentation and record keeping (All members)**: You are required to document all your research activities. *Good documentation will allow others and your future self to follow your work.* If you do not have a strong preference, Keisuke recommends Lab Archives Electronic Lab Notebook ([Ishihara Lab Common](https://mynotebook.labarchives.com/share/Ishihara%2520lab%2520Common%2520Notebook/MC4wfDkzOTEyMS8wL1RyZWVOb2RlLzMyMjE0NDg1ODF8MC4w) for wet lab work and [Ishihara Lab Github](https://github.com/Ishihara-SynthMorph) for code. Please ask Keisuke for access and an introduction. If you prefer physical lab notebooks, you must periodically scan and upload your entries to Lab Archives or the group's OneDrive folder.
+- **Research code (All members)**: It's fine to develop and explore in a personal GitHub repository. Aim to transfer the repo (or a clean archival copy) to [Ishihara-SynthMorph](https://github.com/Ishihara-SynthMorph) by the time of preprint or paper submission, or earlier, for example when you share preliminary results with the lab. Before transferring, clean up or consolidate exploratory code and discuss the scope of cleanup with Keisuke first, since the lab may want to keep more than you'd assume.
 - **CSB seminar attendance (PhD students 2nd year and above):** You are expected to attend all CSB departmental seminars as part of your training. If you do not attend regularly, the lab will not fund your attendance to external conferences.
 
 
@@ -107,9 +108,9 @@ We understand that unexpected emergencies arise and you cannot work as you had p
 	- Other digital notebooks: Export all entries as Word or PDF documents to  your folder in the Ishihara lab NAS. 
 	- Physical notebooks: Physical notebooks stay in the lab. Make a personal copy by scanning relevant pages.
 - [ ] Research code
-	- Transfer any repo that is published, used by others, or that Keisuke requests to the [Ishihara-SynthMorph](https://github.com/Ishihara-SynthMorph) organization (GitHub: repo Settings > General > Transfer ownership, or ask Keisuke to pull it in if you don't have transfer rights).
-	- Before transferring, remove any personal credentials/tokens and add a short README if one doesn't already exist, describing what the code does and how to run it.
-	- Repos that were purely personal exploration with no lasting value can stay on your personal account or be deleted — check with Keisuke if unsure.
+	- Transfer your repo(s) (or a clean archival copy) to the [Ishihara-SynthMorph](https://github.com/Ishihara-SynthMorph) organization, if not done already (GitHub: repo Settings > General > Transfer ownership, or ask Keisuke to pull it in if you don't have transfer rights).
+	- Remove any personal credentials/tokens and add a short README if one doesn't already exist, describing what the code does and how to run it.
+	- Repos that were purely personal exploration with no lasting value can stay on your personal account or be deleted. Check with Keisuke if unsure.
 - [ ] Move your name to the almuni section in [LabMembers.md](LabMembers.md). Include the period that you were part of the group. This will be your last pull request to this repository!
 - [ ] Check all of the above with Keisuke.
 
