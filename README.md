@@ -110,7 +110,7 @@ We understand that unexpected emergencies arise and you cannot work as you had p
 - [ ] Research code
 	- Transfer your repo(s) (or a clean archival copy) to the [Ishihara-SynthMorph](https://github.com/Ishihara-SynthMorph) organization, if not done already (GitHub: repo Settings > General > Transfer ownership, or ask Keisuke to pull it in if you don't have transfer rights).
 	- Remove any personal credentials/tokens and add a short README if one doesn't already exist, describing what the code does and how to run it.
-	- Repos that were purely personal exploration with no lasting value can stay on your personal account or be deleted. Check with Keisuke if unsure.
+	- Repos that were purely personal exploration with no lasting value can stay on your personal account. Check with Keisuke if unsure.
 - [ ] Move your name to the almuni section in [LabMembers.md](LabMembers.md). Include the period that you were part of the group. This will be your last pull request to this repository!
 - [ ] Check all of the above with Keisuke.
 
